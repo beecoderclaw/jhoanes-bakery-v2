@@ -1,0 +1,17 @@
+{
+  "name": "Jhoanes Bakery & Coffee",
+  "vibe": "cozy, artisanal, warm",
+  "description": "Freshly baked goods and artisanal coffee in a warm, inviting atmosphere.",
+  "imageTerms": [
+    "fresh croissants",
+    "cozy cafe interior",
+    "latte art"
+  ],
+  "hours": "Mon-Sun: 7am - 7pm",
+  "phone": "(555) 234-5678",
+  "images": [
+    "https://source.unsplash.com/1200x800/?fresh%20croissants,high-quality",
+    "https://source.unsplash.com/1200x800/?cozy%20cafe%20interior,high-quality",
+    "https://source.unsplash.com/1200x800/?latte%20art,high-quality"
+  ]
+}
